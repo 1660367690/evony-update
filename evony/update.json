@@ -1,0 +1,18 @@
+{
+ "version": "2026-12-13.70",
+ "url": "EvonyHeadless-Update-20261213.zip",
+ "sha256": "90beecd5149964b04442cd1e2fe17a7a925d194343da803b229acdff6e0240e1",
+ "notes": "自动更新包：解压覆盖程序文件，保留账号与配置",
+ "parts": [
+  "EvonyHeadless-Update-20261213.zip.part1",
+  "EvonyHeadless-Update-20261213.zip.part2",
+  "EvonyHeadless-Update-20261213.zip.part3",
+  "EvonyHeadless-Update-20261213.zip.part4"
+ ],
+ "parts_size": [
+  20971520,
+  20971520,
+  20971520,
+  20474245
+ ]
+}
